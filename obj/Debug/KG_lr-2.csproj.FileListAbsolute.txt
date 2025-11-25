@@ -1,0 +1,11 @@
+C:\Users\lexa2\source\repos\KG_lr-2\bin\Debug\KG_lr-2.exe.config
+C:\Users\lexa2\source\repos\KG_lr-2\bin\Debug\KG_lr-2.exe
+C:\Users\lexa2\source\repos\KG_lr-2\bin\Debug\KG_lr-2.pdb
+C:\Users\lexa2\source\repos\KG_lr-2\obj\Debug\KG_lr-2.csproj.AssemblyReference.cache
+C:\Users\lexa2\source\repos\KG_lr-2\obj\Debug\KG_lr_2.Properties.Resources.resources
+C:\Users\lexa2\source\repos\KG_lr-2\obj\Debug\KG_lr-2.csproj.GenerateResource.cache
+C:\Users\lexa2\source\repos\KG_lr-2\obj\Debug\KG_lr-2.csproj.CoreCompileInputs.cache
+C:\Users\lexa2\source\repos\KG_lr-2\obj\Debug\KG_lr-2.exe
+C:\Users\lexa2\source\repos\KG_lr-2\obj\Debug\KG_lr-2.pdb
+C:\Users\lexa2\source\repos\KG_lr-2\obj\Debug\KG_lr-2.exe.config
+C:\Users\lexa2\source\repos\KG_lr-2\obj\Debug\KG_lr2.MainForm.resources
